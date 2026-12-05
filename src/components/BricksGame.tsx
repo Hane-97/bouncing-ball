@@ -12,6 +12,8 @@ import {
 } from '../utils/storage';
 import { UpgradesState } from '../types/game';
 import { UpgradesModal } from './UpgradesModal';
+import { PWAInstallButton } from './PWAInstallButton';
+import { OfflineIndicator } from './OfflineIndicator';
 
 const FIELD_WIDTH = 360;
 const FIELD_HEIGHT = 560;
@@ -1515,8 +1517,9 @@ export const BricksGame: React.FC = () => {
         data-game-result-visible={showResult ? 'true' : 'false'}
       >
         <header className="BricksAndBallsGame-module__eu0IHG__header">
-          <h1>ボールブレイカー</h1>
+          <h1>バウンシングボール</h1>
           <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+            <PWAInstallButton />
             <button
               type="button"
               className="BricksAndBallsGame-module__headerUpgradeBtn"
@@ -1620,7 +1623,7 @@ export const BricksGame: React.FC = () => {
             width={FIELD_WIDTH}
             height={FIELD_HEIGHT}
             className="BricksAndBallsGame-module__eu0IHG__canvas"
-            aria-label="ボールブレイカーのゲームフィールド"
+            aria-label="バウンシングボールのゲームフィールド"
             onPointerDown={handlePointerDown}
             onPointerMove={handlePointerMove}
             onPointerUp={handlePointerUp}
@@ -1910,6 +1913,8 @@ export const BricksGame: React.FC = () => {
           setLives(newUpgrades.durability);
         }}
       />
+
+      <OfflineIndicator />
     </div>
   );
 };

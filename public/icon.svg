@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#27565f"/>
+      <stop offset="100%" stop-color="#183f46"/>
+    </radialGradient>
+    <linearGradient id="trail" x1="0%" y1="100%" x2="80%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#2bb3a8" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#f0b429" stop-opacity="0.95"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <g stroke="#112b30" stroke-width="6">
+    <rect x="86" y="96" width="102" height="62" rx="12" fill="#2bb3a8"/>
+    <rect x="205" y="96" width="102" height="62" rx="12" fill="#f0b429"/>
+    <rect x="324" y="96" width="102" height="62" rx="12" fill="#d6452f"/>
+    <rect x="86" y="176" width="102" height="62" rx="12" fill="#2f9e4f"/>
+    <rect x="324" y="176" width="102" height="62" rx="12" fill="#4b4fd1"/>
+  </g>
+  <path d="M138 418 Q210 340 264 256" fill="none" stroke="url(#trail)" stroke-width="34" stroke-linecap="round"/>
+  <circle cx="268" cy="248" r="44" fill="#fbf7ee" stroke="#112b30" stroke-width="6"/>
+  <circle cx="254" cy="233" r="13" fill="#ffffff"/>
+</svg>
