@@ -1,0 +1,6 @@
+{
+  "name": "ボールブレイカー (Bricks & Balls)",
+  "description": "狙いを定めて複数のボールを発射し、数字つきブロックを崩すBallz風スワイプブロック崩しゲーム。角度を読んで高ラウンドを目指そう！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
