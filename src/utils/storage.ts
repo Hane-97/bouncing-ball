@@ -85,9 +85,11 @@ export const DEFAULT_UPGRADES: UpgradesState = {
 export function getBestScore(): number {
   try {
     const val = localStorage.getItem(BEST_SCORE_KEY);
-    return val ? parseInt(val, 10) : 72;
+    if (!val) return 0;
+    const parsed = parseInt(val, 10);
+    return Number.isFinite(parsed) ? parsed : 0;
   } catch {
-    return 72;
+    return 0;
   }
 }
 

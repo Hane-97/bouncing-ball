@@ -160,6 +160,7 @@ export const BricksGame: React.FC = () => {
     shieldCharges: 0,
     lives: 0,
     hasAwardedPerfectThisTurn: false,
+    initialBest: getBestScore(),
   });
 
   // Base HP formula scaling smoothly from 1 to 500
@@ -375,6 +376,7 @@ export const BricksGame: React.FC = () => {
     s.isFast = false;
     s.lastLaunchAt = 0;
     s.hasAwardedPerfectThisTurn = false;
+    s.initialBest = getBestScore();
 
     setRound(1);
     setBallCount(1);
@@ -523,7 +525,7 @@ export const BricksGame: React.FC = () => {
         setPhase('gameover');
 
         const finalR = s.round;
-        const prevB = getBestScore();
+        const prevB = s.initialBest;
         const isNewB = saveBestScore(finalR);
         if (isNewB) setBestRound(finalR);
 
@@ -1691,6 +1693,8 @@ export const BricksGame: React.FC = () => {
                 <p className="BricksAndBallsGame-module__eu0IHG__delta">
                   {resultStats.finalRound > resultStats.prevBest
                     ? resultStats.prevBest > 0
+                      ? `前回ベストから +${resultStats.finalRound - resultStats.prevBest}R`
+                      : '初のベスト記録を達成！'
                     : `ベスト更新まで あと${resultStats.best - resultStats.finalRound + 1}R`}
                 </p>
                 <dl className="BricksAndBallsGame-module__eu0IHG__stats">
